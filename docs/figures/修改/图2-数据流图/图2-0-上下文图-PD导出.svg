@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="284mm" xmlns="http://www.w3.org/2000/svg" height="85mm" version="1.1" viewBox="0 0 1076 322" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <a target="_parent" xlink:href="#75518A14-951D-4EDA-812F-8F4E20325617">
+      <defs>
+         <linearGradient id="Gradient1" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c8d8f8"/>
+            <stop offset="95%" stop-color="#f2f2ff"/>
+         </linearGradient>
+      </defs>
+      <rect x="846" y="231" fill="url(#Gradient1)" width="213" height="73" stroke="#0080c0" stroke-width="1"/>
+      <text x="952" y="244" fill="#000000" font-size="12" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">E5 LLM 服务</text>
+   </a>
+   <a target="_parent" xlink:href="#F7354185-1D47-493F-9356-39E5570DDCE8">
+      <defs>
+         <linearGradient id="Gradient2" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c8d8f8"/>
+            <stop offset="95%" stop-color="#f2f2ff"/>
+         </linearGradient>
+      </defs>
+      <rect x="845" y="121" fill="url(#Gradient2)" width="213" height="63" stroke="#0080c0" stroke-width="1"/>
+      <text x="951" y="134" fill="#000000" font-size="12" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">E4 OCR 引擎</text>
+   </a>
+   <a target="_parent" xlink:href="#E1E2FDB8-C9F3-4CFB-AF10-32BED6A3ED7C">
+      <defs>
+         <linearGradient id="Gradient3" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c8d8f8"/>
+            <stop offset="95%" stop-color="#f2f2ff"/>
+         </linearGradient>
+      </defs>
+      <rect x="848" y="21" fill="url(#Gradient3)" width="213" height="73" stroke="#0080c0" stroke-width="1"/>
+      <text x="954" y="34" fill="#000000" font-size="12" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">E3 ASR 引擎</text>
+   </a>
+   <a target="_parent" xlink:href="#B4E35825-1E19-4F76-A382-6390D6EDAFEF">
+      <defs>
+         <linearGradient id="Gradient4" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c8d8f8"/>
+            <stop offset="95%" stop-color="#f2f2ff"/>
+         </linearGradient>
+      </defs>
+      <rect x="21" y="204" fill="url(#Gradient4)" width="144" height="86" stroke="#0080c0" stroke-width="1"/>
+      <text x="93" y="217" fill="#000000" font-size="12" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">E2 本地文件系统</text>
+   </a>
+   <a target="_parent" xlink:href="#8FEAB3E7-64FF-4D2B-9823-FFEE05F0E2F6">
+      <defs>
+         <linearGradient id="Gradient5" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c8d8f8"/>
+            <stop offset="95%" stop-color="#f2f2ff"/>
+         </linearGradient>
+      </defs>
+      <rect x="15" y="16" fill="url(#Gradient5)" width="146" height="88" stroke="#0080c0" stroke-width="1"/>
+      <text x="88" y="29" fill="#000000" font-size="12" font-family="'Arial Unicode MS','Arial'" text-anchor="middle">E1 学习者</text>
+   </a>
+   <a target="_parent" xlink:href="#D6569A26-E297-4D44-821F-FD90021CE273">
+      <polyline fill="none" points="161,48 370,48" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="370,48 357,51 357,45" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="266" y="43" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">上传指令 / 检索请求</text>
+   </a>
+   <a target="_parent" xlink:href="#F479A2CD-9F7B-4297-842D-E09694103CAD">
+      <polyline fill="none" points="370,82 161,82" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="161,82 175,79 175,85" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="266" y="78" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">进度事件 / 条目 / 文稿</text>
+   </a>
+   <a target="_parent" xlink:href="#22D848EF-FCCE-494F-A6C1-10C469E1243D">
+      <polyline fill="none" points="165,230 370,230" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="370,230 357,233 357,227" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="268" y="225" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视频原片</text>
+   </a>
+   <a target="_parent" xlink:href="#0110A0F5-A5D5-47EA-9E35-05CB46010458">
+      <polyline fill="none" points="370,271 165,271" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="165,271 179,268 179,274" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="268" y="266" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">批次 Markdown 文稿</text>
+   </a>
+   <a target="_parent" xlink:href="#A93D6277-C6BC-4F0C-9FEA-DB1E29F36CE1">
+      <polyline fill="none" points="634,268 846,268" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="846,268 832,271 832,265" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="740" y="263" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">结构化提示 / JSON</text>
+   </a>
+   <a target="_parent" xlink:href="#2D35BED8-FD80-4972-BC4E-623AF7E2E1EB">
+      <polyline fill="none" points="634,152 845,152" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="845,152 831,155 831,149" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="739" y="148" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">关键帧 / 画面文本</text>
+   </a>
+   <a target="_parent" xlink:href="#6FDE559F-647B-4B41-A260-6765BF963559">
+      <polyline fill="none" points="634,57 848,57" stroke="#0080c0" stroke-width="1"/>
+      <polygon fill="#0080c0" points="848,57 834,60 834,54" stroke="#0080c0" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="741" y="53" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">转写请求 / 逐句时间戳</text>
+   </a>
+   <a target="_parent" xlink:href="#FB3D8A34-3C25-4C30-AEFD-709241C23C9D">
+      <defs>
+         <linearGradient id="Gradient6" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="370" y="16" rx="33" ry="33" fill="url(#Gradient6)" width="264" height="291" stroke="#8080ff" stroke-width="1"/>
+      <line x1="568" x2="634" y1="307" y2="241" stroke="#8080ff" stroke-width="1"/>
+      <text x="502" y="156" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">1</text>
+      <line x1="370" x2="634" y1="161" y2="161" stroke="#8080ff" stroke-width="1"/>
+      <text x="502" y="174" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">VideoMind 视频知识结构化系统</text>
+   </a>
+</svg>
