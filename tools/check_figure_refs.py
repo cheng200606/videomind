@@ -23,6 +23,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 FIG_NUM = re.compile(r"图\s*(\d+)-(\d+)")
 SVG_PATH = re.compile(r"(docs/figures/svg/[A-Za-z0-9_.\-]+\.svg)")
+# 界面图（位图）来源：排版规范 §4.2 明确允许界面图以 PNG 导出物作来源，图注须带「界面图」字样；
+# 结构图仍必须是 docs/figures/svg/ 下的 SVG（PNG 冒充结构图仍判缺陷）
+PNG_PATH = re.compile(r"(docs/prototype/exports/[A-Za-z0-9_.\-@]+\.png)")
 PENDING = ("待补",)
 
 # 规范类文档里的图注是**示例**，不是真图注，不能按章节正文校验
@@ -30,6 +33,10 @@ SKIP = {"排版规范.md"}
 
 
 def svg_exists(rel: str) -> bool:
+    return (ROOT / rel).is_file()
+
+
+def png_exists(rel: str) -> bool:
     return (ROOT / rel).is_file()
 
 
@@ -51,9 +58,17 @@ def check(md: Path) -> tuple[list[str], list[str], int, int]:
         for ch, seq in nums:
             key = (ch, seq)
             svg = SVG_PATH.search(line)
+            png = PNG_PATH.search(line)
             if svg:
                 if not svg_exists(svg.group(1)):
                     problems.append(f"{md.name}:{i} 图 {ch}-{seq} 指向的文件不存在：{svg.group(1)}")
+                captions.add(key)
+            elif png:
+                # 界面图：图注必须带「界面图」三字（排版规范 §4.2），文件必须存在
+                if not png_exists(png.group(1)):
+                    problems.append(f"{md.name}:{i} 图 {ch}-{seq} 指向的文件不存在：{png.group(1)}")
+                if "界面图" not in line:
+                    problems.append(f"{md.name}:{i} 图 {ch}-{seq} 界面图图注缺「界面图」标注")
                 captions.add(key)
             elif any(p in line for p in PENDING):
                 gaps.append(f"{md.name}:{i} 图 {ch}-{seq} 待补")

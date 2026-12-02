@@ -1,0 +1,178 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1180" height="900" version="1.1" viewBox="-30 -25 1180 900">
+
+   <rect x="154" y="16" fill="#ffffff" width="814" height="819" stroke="#000000" stroke-width="1"/>
+
+   <text x="159" y="30" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'">&gt;</text>
+
+   <a target="_parent" xlink:href="#34B2B84F-3846-4179-BB51-9804877E3F3E"/>
+
+   <polyline fill="none" points="275,252 58,436" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="516,247 59,438" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="507,345 63,436" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="60,434 345,581" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="70,441 510,525" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="61,439 300,711" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="63,440 542,732" stroke="#0080ff" stroke-width="1"/>
+
+   <polyline fill="none" points="64,438 277,437" stroke="#0080ff" stroke-width="1"/>
+
+   <a target="_parent" xlink:href="#B576DFD4-AB74-445B-A268-8A2E65989B6D">
+
+      <polyline fill="none" points="349,211 349,169" stroke="#8080ff" stroke-width="1"/>
+
+      <polyline fill="none" points="353,182 349,169 345,182" stroke="#8080ff" stroke-width="1"/>
+
+      <text x="349" y="194" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">&lt;&lt;include&gt;&gt;</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#BC79C7B2-162B-4863-BCEB-D6D7C20C7102">
+
+      <polyline fill="none" points="752,232 664,232" stroke="#8080ff" stroke-width="1"/>
+
+      <polyline fill="none" points="677,228 664,232 677,236" stroke="#8080ff" stroke-width="1"/>
+
+      <text x="708" y="227" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">&lt;&lt;extend&gt;&gt;</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#BEF336C8-82A1-4EE9-8B02-5DA25F0686C6">
+
+      <polyline fill="none" points="1036,636 935,636" stroke="#0080ff" stroke-width="1"/>
+
+   </a>
+
+   <a target="_parent" xlink:href="#4E3C114C-3047-4718-8F11-4C71F3A9FAD5">
+
+      <ellipse cx="344" cy="132" rx="48" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="344" y="136" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">导入预检</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#0FE89961-3432-4884-BC61-7C68003EDE95">
+
+      <ellipse cx="355" cy="248" rx="92" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="355" y="252" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-01 批量导入本地视频</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#1CD3C4EB-C843-4F18-BCC3-5D43FFAD8E7F">
+
+      <ellipse cx="571" cy="234" rx="92" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="571" y="238" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-02 查看批次解析进度</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#FB5A0B1C-5FFE-4898-BF53-82D1394B3AAA">
+
+      <ellipse cx="829" cy="229" rx="76" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="829" y="233" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-03 单条失败重试</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#7AF0298F-4567-4B81-B77A-18BA8802D9D1">
+
+      <ellipse cx="573" cy="347" rx="76" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="573" y="351" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-04 生成指定产物</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#9287B651-F99F-432D-B807-79F37370B947">
+
+      <ellipse cx="356" cy="434" rx="92" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="356" y="438" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-05 从条目溯源到原片</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#A57C2301-0CBB-483C-8BF9-BA96C259E67F">
+
+      <ellipse cx="363" cy="560" rx="100" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="363" y="564" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-06 打标签·采纳或驳回</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#2A340D33-881C-467D-B2B7-59EA9AD3100D">
+
+      <ellipse cx="580" cy="533" rx="92" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="580" y="537" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-07 按标签跨视频检索</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#0B865F37-3916-4496-A59A-F616DB40D9EA">
+
+      <ellipse cx="360" cy="724" rx="84" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="360" y="728" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-08 修正讲义并留痕</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#10EFFB90-2DA8-4518-A011-1F34D2D53DBC">
+
+      <ellipse cx="586" cy="729" rx="76" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="586" y="733" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-09 导出批次文稿</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#7217ADD4-699A-4B15-83E0-250D00D1AFC5">
+
+      <ellipse cx="834" cy="637" rx="100" ry="36" fill="#c0ffff" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="834" y="641" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">UC-10 提供批次结构化数据</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#8E21EB3A-8080-4C21-BAAF-73559500E7B4">
+
+      <ellipse cx="36" cy="409" rx="14" ry="14" fill="#ffffc0" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="37" x2="37" y1="424" y2="453" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="8" x2="66" y1="438" y2="438" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="8" x2="37" y1="482" y2="453" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="66" x2="37" y1="482" y2="453" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="36" y="495" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">学习者</text>
+
+   </a>
+
+   <a target="_parent" xlink:href="#CF44575A-362E-465A-B34F-CC882B72F561">
+
+      <ellipse cx="1058" cy="605" rx="14" ry="14" fill="#ffffc0" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="1059" x2="1059" y1="620" y2="649" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="1030" x2="1088" y1="635" y2="635" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="1030" x2="1059" y1="678" y2="649" stroke="#0080ff" stroke-width="2"/>
+
+      <line x1="1088" x2="1059" y1="678" y2="649" stroke="#0080ff" stroke-width="2"/>
+
+      <text x="1058" y="691" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">&lt;&lt;第三方系统&gt;&gt;</text>
+
+      <text x="1058" y="705" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">AI 助手插件</text>
+
+   </a>
+
+   <text x="199" y="46" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">VideoMind </text>
+
+   <text x="199" y="58" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视析</text>
+
+</svg>
