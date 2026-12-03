@@ -9,8 +9,8 @@
      矢量图嵌入（SVG 无法由 python-docx 直接嵌入，脚本留了嵌入位提示）、封面信息表填写。
 
 章节来源（docs/delivery/ 下）：
-    v0.17_ch1_项目概述.md / v0.17_ch2_可行性分析.md / v0.17_ch3_需求分析.md /
-    v0.17_ch4_系统设计.md / v0.17_ch5_系统实现与测试.md / v0.17_ch6_小组讨论记录.md
+    v0.17_ch1_项目简介.md / v0.17_ch2_产品定义和使用场景.md / v0.17_ch3_需求分析.md /
+    v0.17_ch4_概要设计.md / v0.17_ch5_详细设计.md / v0.17_ch6_小组工作记录.md
 
 解析约定：
     - `# / ## / ### / ####` → Heading 1-4（章标题另起一页由 Heading 1 样式控制）；
@@ -40,12 +40,12 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = sk.OUT
 
 CHAPTER_FILES = [
-    "v0.17_ch1_项目概述.md",
-    "v0.17_ch2_可行性分析.md",
+    "v0.17_ch1_项目简介.md",
+    "v0.17_ch2_产品定义和使用场景.md",
     "v0.17_ch3_需求分析.md",
-    "v0.17_ch4_系统设计.md",
-    "v0.17_ch5_系统实现与测试.md",
-    "v0.17_ch6_小组讨论记录.md",
+    "v0.17_ch4_概要设计.md",
+    "v0.17_ch5_详细设计.md",
+    "v0.17_ch6_小组工作记录.md",
 ]
 
 # 矢量图嵌入位：标记段由 tools/update_docx_fields.ps1（Word COM）替换为原生 SVG 内嵌图
@@ -87,8 +87,8 @@ def parse_md(path: Path) -> list[tuple[str, str | list[list[str]]]]:
     """
     lines = path.read_text(encoding="utf-8").splitlines()
     skip_until: str | None = None
-    if path.name.endswith("ch6_小组讨论记录.md"):
-        skip_until = "归档区"      # 「### 记录模板 …」→ 跳到「### 归档区」为止
+    if path.name.endswith("ch6_小组工作记录.md"):
+        skip_until = None
     blocks: list[tuple[str, str | list[list[str]]]] = []
     skipping_tpl = False
     skipping_tail = False
@@ -297,8 +297,6 @@ def build() -> Path:
         blocks = parse_md(ROOT / "docs" / "delivery" / name)
         renderer.render(blocks)
 
-    _build_collation_note(doc)
-
     OUT.parent.mkdir(parents=True, exist_ok=True)
     doc.save(OUT)
     return OUT
@@ -382,7 +380,7 @@ def _build_front_matter(doc: Document):
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p.paragraph_format.space_before = Pt(18)
     p.paragraph_format.first_line_indent = Pt(0)
-    sk.set_run_font(p.add_run("软件工程课程项目 · 交付文档（第一版）"), east=sk.BODY_EAST, size=16)
+    sk.set_run_font(p.add_run("软件工程课程项目 · 交付文档 v0.17"), east=sk.BODY_EAST, size=16)
     for _ in range(2):
         doc.add_paragraph()
 
@@ -390,7 +388,7 @@ def _build_front_matter(doc: Document):
     info.autofit = False
     info_rows = [
         ("组　　号", "（待填）"),
-        ("小组成员", "（待填：姓名 / 学号，共 4 人）"),
+        ("小组成员", "程夏　张镕韬　杨子力　凡（学号待填）"),
         ("角色分工", "需求与统筹 / 原型与界面 / UML 与建模 / 后端与数据"),
         ("指导教师", "（待填）"),
         ("完成日期", "2026 年 12 月"),
@@ -423,6 +421,14 @@ def _build_front_matter(doc: Document):
     sk.config_section(sec)
     sk.clear_header_footer(sec)
     sk.set_page_numbering(sec, fmt="upperRoman", start=1)
+    sk.add_footer_page_number(sec)
+
+    _build_change_log(doc)
+
+    sec = doc.add_section(WD_SECTION.NEW_PAGE)
+    sk.config_section(sec)
+    sk.clear_header_footer(sec)
+    sk.set_page_numbering(sec, fmt="upperRoman")
     sk.add_footer_page_number(sec)
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -465,37 +471,58 @@ def _build_front_matter(doc: Document):
     sk.add_footer_page_number(sec)
 
 
-def _build_collation_note(doc: Document):
-    """合稿说明（提交前删除）——记录本脚本已完成与仍需人工完成的步骤。"""
-    doc.add_page_break()
+def _build_change_log(doc: Document):
+    """变更记录页（成绩单要求：作者不合注，逐版本逐人署名）。"""
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.paragraph_format.space_before = Pt(24)
-    p.paragraph_format.space_after = Pt(18)
+    p.paragraph_format.space_after = Pt(6)
     p.paragraph_format.first_line_indent = Pt(0)
-    sk.set_run_font(p.add_run("合稿说明（本页提交前删除）"), east=sk.HEAD_EAST, size=16, bold=True)
+    sk.set_run_font(p.add_run("变更记录"), east=sk.HEAD_EAST, size=16, bold=True)
+    p = doc.add_paragraph()
+    p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(12)
+    p.paragraph_format.first_line_indent = Pt(0)
+    sk.set_run_font(p.add_run("（作者不合注，工作重合部分用版本迭代区分）"), size=9)
 
-    done = [
-        "六章正文已由 tools/fill_delivery_docx.py 从 docs/delivery/v0.17_ch*.md 填充；章节 md 为正文唯一来源，改文字先改 md 再重跑脚本。",
-        "标题样式、三线表、表注（表上方）与图注（图下方）段落已按 docs/delivery/排版规范.md 套好。",
-        "图注/表注已转成 SEQ 题注域（按章重起编号），插图已嵌入：矢量结构图由 Word 原生嵌入（SVG + 栅格回退），界面图按 2x 位图嵌入并标注「界面图」。",
-        "目录与图表目录已由 Word（COM）按 Heading 与题注域更新，含页码；后续改动后重跑 tools/update_docx_fields.ps1 即可整体刷新。",
+    rows = [
+        ("日期", "版本", "变更说明", "作者"),
+        ("2026-11-05", "v0.1", "初始化仓库与协作基座（README / CONTRIBUTING / CHANGELOG / 分支保护）", "程夏"),
+        ("2026-11-05", "v0.2", "新增产品定义、交付与排期、分工与任务卡；冻结选题与范围", "程夏"),
+        ("2026-11-05", "v0.6", "需求章 v0.5：用户画像、用例清单、F1–F5 用例", "程夏"),
+        ("2026-11-15", "v0.8.1", "解析管线段 UML 建模与链路走读核对", "杨子力"),
+        ("2026-11-06", "v0.9", "界面重设计：信息架构重组与视觉统一", "张镕韬"),
+        ("2026-11-07", "v0.10", "「时间码即溯源」视觉系统精修", "程夏"),
+        ("2026-11-13", "v0.13", "检索体验、暗色主题与长列表性能", "程夏"),
+        ("2026-11-14", "v0.16", "可达性全量扫描、图表暗色适配、转写档位实测", "程夏"),
+        ("2026-11-19", "v0.17-A", "12 页高保真原型、页 4 可点击、2x 界面图导出", "张镕韬"),
+        ("2026-11-19", "v0.17-B", "用例图、时序图 A/B、状态机图（4 张 SVG）与解析链路", "杨子力"),
+        ("2026-11-23", "v0.17-C", "类图 / ER 图 / 部署图、数据字典、可行性章与详细设计章", "凡"),
+        ("2026-12-03", "v0.17", "按作业成绩单结构重排六章、压缩正文、统一排版与附录工作记录", "程夏"),
     ]
-    todo = [
-        "封面信息表：组号、成员姓名与学号、指导教师待填。",
-        "图 3-2 活动图补画入库（docs/figures/，源文件 + SVG）后：在 3.5.2 图注位置插入图片并转 SEQ 题注（编号自动续入第 3 章）。",
-        "变更记录页与成绩单首页表在《软件工程作业成绩单》文件内填写（模板禁止增删行列，只填内容）——从 CHANGELOG.md 逐版本逐人搬运，严禁合注。",
-        "提交前跑 docs/delivery/交付前检查单.md 与 tools/ 四个核对脚本。",
-    ]
-    for title, items in (("本脚本已完成", done), ("仍需人工完成", todo)):
-        p = doc.add_paragraph()
-        p.paragraph_format.first_line_indent = Pt(0)
-        p.paragraph_format.space_before = Pt(12)
-        sk.set_run_font(p.add_run("· " + title), east=sk.HEAD_EAST, size=12, bold=True)
-        for line in items:
-            p = doc.add_paragraph()
-            p.paragraph_format.first_line_indent = Pt(0)
-            sk.set_run_font(p.add_run("  - " + line), size=10.5)
+    ncols = len(rows[0])
+    t = doc.add_table(rows=len(rows), cols=ncols)
+    widths = (Cm(3.0), Cm(2.2), Cm(8.0), Cm(2.3))
+    for ri, row in enumerate(rows):
+        for ci, text in enumerate(row):
+            cell = t.rows[ri].cells[ci]
+            cell.width = widths[ci]
+            para = cell.paragraphs[0]
+            para.paragraph_format.first_line_indent = Pt(0)
+            para.paragraph_format.line_spacing = 1.0
+            para.paragraph_format.space_before = Pt(1)
+            para.paragraph_format.space_after = Pt(1)
+            if ri == 0:
+                para.alignment = WD_ALIGN_PARAGRAPH.CENTER
+                sk.set_run_font(para.add_run(text), size=10.5, bold=True)
+            else:
+                sk.set_run_font(para.add_run(text), size=10.5)
+    for ci, w in enumerate(widths):
+        t.columns[ci].width = w
+        for cell in t.columns[ci].cells:
+            cell.width = w
+    sk.style_three_line(t)
+
+
 
 
 if __name__ == "__main__":
