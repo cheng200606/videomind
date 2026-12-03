@@ -6,8 +6,8 @@
 | --- | --- | --- |
 | 图1-用例图/ | 图 1 用例图 | fig1-usecase.svg / .png / .oom + README |
 | 图2-数据流图/ | 图 2 数据流图 | PD 导出 0 层 / 1 层 PNG / SVG / BPM（7 加工、21 流）+ README |
-| 图3-时序图A/ | 图 3 时序图 A | 中文版 PNG / 美观版 PNG / .oom / ref 示意图 + README |
-| 图4-时序图B/ | 图 4 时序图 B | PD 定稿 11 消息（含 7b/9b）/ 9 消息压缩图 + README |
+| 图3-时序图A/ | 图 3 时序图 A | PD 导出 PNG / SVG / .oom + README |
+| 图4-时序图B/ | 图 4 时序图 B | PD 定稿 11 消息（含 7b/9b）PNG / SVG / .oom + README |
 | 图7-状态图/ | 图 7 状态图 | PD 导出 PNG / SVG / OOM（15 状态、21 迁移）+ README |
 | 泳道图/ | 图 2B 辅图 | 5 泳道解析流程 PNG / SVG / OOM + README |
 
