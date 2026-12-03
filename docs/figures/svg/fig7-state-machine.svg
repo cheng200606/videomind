@@ -1,111 +1,308 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1520 1250" width="1520" height="1250" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
-<defs><marker id="a" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0.6,0.9 L9.4,5 L0.6,9.1 Z" fill="#334155"/></marker><marker id="av" viewBox="0 0 10 10" refX="9.2" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0.6,0.9 L9.4,5 L0.6,9.1 Z" fill="#8b5cf6"/></marker></defs>
-<rect x="0" y="0" width="1520" height="1250" fill="#ffffff"/>
-<text x="760.0" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">图 7　状态机图：解析任务状态机（视频级 + 阶段级）与讲义修订状态机</text>
-<rect x="30" y="60" width="1460" height="512" rx="4" fill="#fbfcfe" stroke="#e2e8f0" stroke-width="1"/>
-<text x="48" y="82" font-size="12" font-weight="700" fill="#0f172a">① 视频级 · VideoStatus —— 单条视频（Video 行）的解析状态，一次解析产生一个终态</text>
-<rect x="30" y="594" width="1460" height="252" rx="4" fill="#fbfcfe" stroke="#e2e8f0" stroke-width="1"/>
-<text x="48" y="616" font-size="12" font-weight="700" fill="#0f172a">② 阶段级 · StageStatus —— 6 个具名状态：PENDING / RUNNING / DONE / PARTIAL / FAILED / SKIPPED（每个视频的 4 个阶段各自独立流转）</text>
-<rect x="30" y="862" width="1460" height="250" rx="4" fill="#fbfcfe" stroke="#e2e8f0" stroke-width="1"/>
-<text x="48" y="884" font-size="12" font-weight="700" fill="#0f172a">③ 讲义级 · RevisionState —— 条目修订留痕，转移表见 REVISION_TRANSITIONS（非法跳转 422）</text>
-<path d="M117,300 L148,300" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M306,300 L400,300" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M570,300 L650,300 L650,180 L820,180" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M650,300 L820,300" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M650,300 L650,420 L820,420" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M1000,180 L1060,180 L1060,289 L1110,297" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M1000,300 L1109,300" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M1000,420 L1060,420 L1060,311 L1110,303" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M910,450 L910,560" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M1000,318 L1090,318 L1090,560 L910,560" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M910,560 L485,560 L485,330" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M200,270 L200,110 L1050,110 L1050,255 L900,255 L900,270" fill="none" stroke="#8b5cf6" stroke-width="1.1" stroke-dasharray="5.5,3.5" marker-end="url(#av)"/>
-<path d="M280,717 L350,717" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M555,717 L555,665 L700,665" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M555,717 L700,717" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M555,717 L555,795 L700,795" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M220,744 L220,786" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M117,970 L150,970" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M330,970 L420,970" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M620,970 L710,970" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M890,970 L980,970" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M1070,1000 L1070,1052 L520,1052 L520,1000" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M520,940 L520,922 L265,922 L265,940" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<path d="M800,940 L800,900 L200,900 L200,940" fill="none" stroke="#334155" stroke-width="1.1" marker-end="url(#a)"/>
-<circle cx="108" cy="300" r="9" fill="#334155"/>
-<rect x="148" y="270" width="158" height="60" rx="6" fill="#eef2f7" stroke="#94a3b8" stroke-width="1.3"/>
-<text x="227.0" y="298.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PENDING</text>
-<rect x="400" y="270" width="170" height="60" rx="6" fill="#e8eefc" stroke="#7c96c8" stroke-width="1.3"/>
-<text x="485.0" y="298.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">RUNNING</text>
-<rect x="820" y="150" width="180" height="60" rx="6" fill="#e9f6ee" stroke="#5f9e78" stroke-width="1.3"/>
-<text x="910.0" y="178.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">SUCCEEDED</text>
-<text x="910.0" y="193.0" text-anchor="middle" font-size="8.5" fill="#475569">四阶段无异常</text>
-<rect x="820" y="270" width="180" height="60" rx="6" fill="#fdeceb" stroke="#c07a7a" stroke-width="1.3"/>
-<text x="910.0" y="298.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">FAILED</text>
-<text x="910.0" y="313.0" text-anchor="middle" font-size="8.5" fill="#475569">可重试</text>
-<rect x="820" y="390" width="180" height="60" rx="6" fill="#fdf4e4" stroke="#c9a227" stroke-width="1.3"/>
-<text x="910.0" y="418.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PARTIAL</text>
-<text x="910.0" y="433.0" text-anchor="middle" font-size="8.5" fill="#475569">产物可用但不完整</text>
-<circle cx="1120" cy="300" r="11" fill="none" stroke="#334155" stroke-width="1.5"/>
-<circle cx="1120" cy="300" r="6" fill="#334155"/>
-<rect x="140" y="690" width="140" height="54" rx="6" fill="#eef2f7" stroke="#94a3b8" stroke-width="1.3"/>
-<text x="210.0" y="715.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PENDING</text>
-<rect x="350" y="690" width="140" height="54" rx="6" fill="#e8eefc" stroke="#7c96c8" stroke-width="1.3"/>
-<text x="420.0" y="715.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">RUNNING</text>
-<rect x="700" y="640" width="140" height="50" rx="6" fill="#e9f6ee" stroke="#5f9e78" stroke-width="1.3"/>
-<text x="770.0" y="663.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">DONE</text>
-<rect x="700" y="692" width="140" height="50" rx="6" fill="#fdf4e4" stroke="#c9a227" stroke-width="1.3"/>
-<text x="770.0" y="715.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PARTIAL</text>
-<rect x="700" y="770" width="140" height="50" rx="6" fill="#fdeceb" stroke="#c07a7a" stroke-width="1.3"/>
-<text x="770.0" y="793.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">FAILED</text>
-<rect x="135" y="786" width="170" height="56" rx="6" fill="#e6f1f4" stroke="#5b8fa8" stroke-width="1.3"/>
-<text x="220.0" y="812.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">SKIPPED</text>
-<text x="220.0" y="827.0" text-anchor="middle" font-size="8.5" fill="#475569">画面通道未启用 / 无关键帧</text>
-<circle cx="108" cy="970" r="9" fill="#334155"/>
-<rect x="150" y="940" width="180" height="60" rx="6" fill="#eef2f7" stroke="#94a3b8" stroke-width="1.3"/>
-<text x="240.0" y="968.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">DRAFT</text>
-<text x="240.0" y="983.0" text-anchor="middle" font-size="8.5" fill="#475569">条目落库时自动建版本</text>
-<rect x="420" y="940" width="200" height="60" rx="6" fill="#e8eefc" stroke="#7c96c8" stroke-width="1.3"/>
-<text x="520.0" y="968.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">PENDING_CONFIRM</text>
-<text x="520.0" y="983.0" text-anchor="middle" font-size="8.5" fill="#475569">待人工确认</text>
-<rect x="710" y="940" width="180" height="60" rx="6" fill="#e9f6ee" stroke="#5f9e78" stroke-width="1.3"/>
-<text x="800.0" y="968.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">CONFIRMED</text>
-<text x="800.0" y="983.0" text-anchor="middle" font-size="8.5" fill="#475569">计入导出</text>
-<rect x="980" y="940" width="180" height="60" rx="6" fill="#f4effe" stroke="#8b5cf6" stroke-width="1.3"/>
-<text x="1070.0" y="968.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">REVISED</text>
-<text x="1070.0" y="983.0" text-anchor="middle" font-size="8.5" fill="#475569">已修订，可再提交</text>
-<text x="353" y="292" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">顺序取到该条</text>
-<text x="733" y="172" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">①~④ 全部 DONE</text>
-<text x="735" y="292" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">①转写失败 / ③④异常</text>
-<text x="733" y="412" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">任一阶段 FAILED 或 PARTIAL</text>
-<text x="700" y="552" text-anchor="middle" font-size="8.5" font-weight="700" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">retry /videos/{id}/retry：四阶段重置为 PENDING 后重跑</text>
-<text x="520" y="102" text-anchor="middle" font-size="8.5" fill="#8b5cf6" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">服务重启：遗留 PENDING / RUNNING 一律置 FAILED（recover_orphan_runs）</text>
-<text x="315" y="709" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">阶段开始</text>
-<text x="625" y="657" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">全部成功</text>
-<text x="626" y="709" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">个别块失败</text>
-<text x="625" y="787" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">异常中断</text>
-<text x="228" y="772" text-anchor="start" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">降级：不经 RUNNING，直接置 SKIPPED</text>
-<text x="375" y="962" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">提交待确认</text>
-<text x="665" y="962" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">确认</text>
-<text x="935" y="962" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">修订</text>
-<text x="795" y="1044" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">再次提交</text>
-<text x="392" y="914" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">驳回</text>
-<text x="500" y="892" text-anchor="middle" font-size="8.5" fill="#334155" stroke="#ffffff" stroke-width="3.2" paint-order="stroke" stroke-linejoin="round">回退重写</text>
-<text x="900" y="668.0" font-size="8.6" fill="#475569">每个视频固定 4 行阶段状态：</text>
-<text x="900" y="682.5" font-size="8.6" fill="#475569">transcribe / visual / structure / artifact</text>
-<text x="900" y="697.0" font-size="8.6" fill="#475569"></text>
-<text x="900" y="711.5" font-size="8.6" fill="#475569">· SKIPPED 是真实状态值（页 12 异常态），</text>
-<text x="900" y="726.0" font-size="8.6" fill="#475569">  E2E 实测 visual: skipped；但它不计入</text>
-<text x="900" y="740.5" font-size="8.6" fill="#475569">  不完整判定（bad = FAILED, PARTIAL），</text>
-<text x="900" y="755.0" font-size="8.6" fill="#475569">  故画面通道关闭时视频仍可 SUCCEEDED</text>
-<text x="900" y="769.5" font-size="8.6" fill="#475569">· 阶段 FAILED 不必然使视频 FAILED：</text>
-<text x="900" y="784.0" font-size="8.6" fill="#475569">  仅 transcribe / structure / artifact 终止整条</text>
-<text x="900" y="798.5" font-size="8.6" fill="#475569">· 重试时四阶段统一重置为 PENDING</text>
-<text x="34" y="1139.0" font-size="8.6" fill="#475569">注①：三层状态机画在同一画布，是因为它们串在同一条业务链上（视频解析 → 条目落库 → 讲义修订），但三者互相独立，不共享状态变量。</text>
-<text x="34" y="1154.5" font-size="8.6" fill="#475569">注②：依据代码——视频 VideoStatus 5 个具名状态、阶段 StageStatus 6 个（含 SKIPPED）、讲义 RevisionState 4 个（转移表 REVISION_TRANSITIONS 在 enums.py 中显式声明）。</text>
-<text x="34" y="1170.0" font-size="8.6" fill="#475569">注③：任务卡记「7 状态含重试」为粗口径；本图按 enums.py 逐字实现，共 15 个具名状态，一个不合并，以便与代码逐条对照、答辩可现场指认。</text>
-<text x="34" y="1185.5" font-size="8.6" fill="#475569">注④：重试不是状态内自环。/videos/{id}/retry 先把四个阶段统一重置为 PENDING 再重跑，等同重新开始一次解析，故箭头重入 RUNNING，而不是把 PARTIAL 直接改成 SUCCEEDED。</text>
-<text x="34" y="1201.0" font-size="8.6" fill="#475569">注⑤：进程重启兜底 recover_orphan_runs：遗留的 PENDING / RUNNING 视频一律置 FAILED，并写入「服务重启导致解析中断，可重试」，保证可重试、可删除，不会永久卡在 RUNNING。</text>
-<text x="34" y="1216.5" font-size="8.6" fill="#475569">注⑥：批次 VideoBatch 状态不另画。它由 _recompute_batch_status 按成员视频终态聚合（全 SUCCEEDED → SUCCEEDED；含任一 SUCCEEDED / PARTIAL → PARTIAL；否则 FAILED），是派生值，不接受外部直接置位。</text>
-<text x="34" y="1232.0" font-size="8.6" fill="#475569">注⑦：讲义流转两条硬约束——不在 REVISION_TRANSITIONS 中的跳转一律 422（如 DRAFT → CONFIRMED）；每次流转追加一条 Revision 快照，历史不覆盖，只有 CONFIRMED / REVISED 计入导出。</text>
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="379mm" xmlns="http://www.w3.org/2000/svg" height="142mm" version="1.1" viewBox="0 0 1434 539" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <text x="190" y="38" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle"> 视频级 </text>
+   <text x="190" y="48" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">VideoStatus</text>
+   <text x="724" y="52" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段级 </text>
+   <text x="724" y="62" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">StageStatus</text>
+   <text x="1261" y="108" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">讲义级 </text>
+   <text x="1261" y="118" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">RevisionState</text>
+   <a target="_parent" xlink:href="#85EA39C0-8B77-40D0-BC2B-E6D0524B16F3">
+      <polyline fill="none" points="724,109 724,127 725,127 725,145" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="725,145 722,132 728,132" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#88CCAD1B-21B1-4BA6-B01C-4917799D0DB5">
+      <polyline fill="none" points="1258,161 1258,177 1259,177 1259,193" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1259,193 1256,179 1262,179" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#6D08B2B5-5A8C-4CBE-A59B-0986A99EDC30">
+      <polyline fill="none" points="186,87 186,104 186,104 186,121" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="186,121 183,107 189,107" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#F6BA6AC9-3B6F-40FB-AF4F-639CE4933685">
+      <polyline fill="none" points="186,154 186,188" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="186,188 183,174 189,174" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="210" y="178" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">取到该条</text>
+   </a>
+   <a target="_parent" xlink:href="#DDE68960-AFEB-4990-8D00-D683DAA6832F">
+      <polyline fill="none" points="183,221 183,254" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="183,254 180,241 186,241" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="212" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">①~④ DONE</text>
+   </a>
+   <a target="_parent" xlink:href="#DD3DAA6D-C4D2-43B8-92CA-E61B4DC29B08">
+      <polyline fill="none" points="133,410 42,410 42,144 124,144" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="124,144 110,147 110,141" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="47" y="383" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">retry / 重置</text>
+   </a>
+   <a target="_parent" xlink:href="#D61A1A98-3CD4-471F-84E6-C8C3D29C0FD3">
+      <polyline fill="none" points="124,128 94,128 94,139" stroke="#0080ff" stroke-width="1"/>
+      <polyline fill="none" points="94,149 94,337 123,337" stroke="#0080ff" stroke-width="1"/>
+      <path d="M94,149 A5,5 0 0,0 100,144" fill="none" stroke="#0080ff" stroke-width="1"/>
+      <line x1="100" x2="100" y1="144" y2="144" stroke="#0080ff" stroke-width="1"/>
+      <path d="M100,144 A5,5 0 0,0 94,139" fill="none" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="124,128 110,131 110,125" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="96" y="305" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">retry / 重置</text>
+   </a>
+   <a target="_parent" xlink:href="#DD4FD7D6-6E7E-42C6-8B9A-62ACB9D5EE2D">
+      <polyline fill="none" points="230,419 363,419 363,137 236,137" stroke="#0080ff" stroke-width="1" stroke-dasharray="16,8"/>
+      <polygon fill="#0080ff" points="230,419 243,416 243,422" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="309" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">服务重启 / 写中断原因</text>
+   </a>
+   <a target="_parent" xlink:href="#51498FF0-F9A1-4F9C-BAFE-6A633E5CCE93">
+      <polyline fill="none" points="725,179 725,209" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="725,209 722,196 728,196" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="749" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段开始</text>
+   </a>
+   <a target="_parent" xlink:href="#65DCEBB0-5B19-4B88-B267-BF8C555C4D27">
+      <polyline fill="none" points="726,243 726,285" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="726,285 723,272 729,272" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="750" y="267" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">全部成功</text>
+   </a>
+   <a target="_parent" xlink:href="#AA40D5EE-A8E4-46E4-95ED-94C424FE242B">
+      <polyline fill="none" points="673,229 633,229 633,362 669,362" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="669,362 656,365 656,359" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="644" y="265" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">个别块失败</text>
+   </a>
+   <a target="_parent" xlink:href="#094B72E0-7189-47C6-8247-F6B8A773C8E3">
+      <polyline fill="none" points="785,226 866,226 866,437 776,437" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="776,437 789,434 789,440" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="858" y="255" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">异常中断</text>
+   </a>
+   <a target="_parent" xlink:href="#0B88FB00-FDF0-4628-95CA-BC2397E9BC67">
+      <polyline fill="none" points="672,162 572,162 572,507 680,507" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="680,507 667,510 667,504" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="617" y="156" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">OCR 关闭/无关键帧</text>
+   </a>
+   <a target="_parent" xlink:href="#78360C4E-7720-4770-A733-719B3BB60C7A">
+      <polyline fill="none" points="1262,226 1262,259" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1262,259 1259,246 1265,246" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="1288" y="240" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">提交确认</text>
+   </a>
+   <a target="_parent" xlink:href="#5168FBB4-C91A-4A4A-9466-8275AE77CDDB">
+      <polyline fill="none" points="1193,259 1193,213 1212,213" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1212,213 1199,216 1199,210" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="1187" y="234" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">驳回</text>
+   </a>
+   <a target="_parent" xlink:href="#6A63674F-0284-4564-9CC2-AB23D56C80C7">
+      <polyline fill="none" points="1261,292 1261,334" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1261,334 1258,321 1264,321" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="1275" y="317" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">确认</text>
+   </a>
+   <a target="_parent" xlink:href="#DEEAEC7B-33F1-40CF-B73E-3892031AA58B">
+      <polyline fill="none" points="1261,367 1261,396" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1261,396 1258,382 1264,382" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="1275" y="391" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">修订</text>
+   </a>
+   <a target="_parent" xlink:href="#677E1601-838D-411C-8D48-F149704CBC1B">
+      <polyline fill="none" points="1317,413 1413,413 1413,273 1338,273" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1338,273 1351,270 1351,276" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="1356" y="410" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">再次提交</text>
+   </a>
+   <a target="_parent" xlink:href="#4DD9CC67-7240-4694-974C-069C7EF08FEF">
+      <polyline fill="none" points="1193,350 1109,350 1109,201 1212,201" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="1212,201 1199,204 1199,198" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="1137" y="340" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">回退重写</text>
+   </a>
+   <a target="_parent" xlink:href="#E3C74748-1E0E-45F6-8CAD-95266A0F39A4">
+      <polyline fill="none" points="239,217 269,217 269,337 245,337" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="245,337 258,334 258,340" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="271" y="249" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">任一失败</text>
+   </a>
+   <a target="_parent" xlink:href="#019CA0DF-FD94-49E5-A389-9424B106A599">
+      <polyline fill="none" points="239,196 297,196 297,408 230,408" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="230,408 243,405 243,411" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="300" y="190" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">转写/异常</text>
+   </a>
+   <a target="_parent" xlink:href="#E9F275E7-C9EA-486A-B405-A9D22308E181">
+      <defs>
+         <linearGradient id="Gradient1" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="121" y="254" rx="3" ry="3" fill="url(#Gradient1)" width="124" height="30" stroke="#0080c0" stroke-width="1"/>
+      <text x="183" y="264" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视频：成功 SUCCEEDED</text>
+      <line x1="121" x2="245" y1="269" y2="269" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#956092C7-BA58-40FE-94EC-EBAF7B6B8ADB">
+      <defs>
+         <linearGradient id="Gradient2" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="124" y="121" rx="4" ry="4" fill="url(#Gradient2)" width="112" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="179" y="131" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视频：待处理 PENDING</text>
+      <line x1="124" x2="236" y1="136" y2="136" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#CB3A8B10-B425-42BA-BA84-7544E5B81A50">
+      <defs>
+         <linearGradient id="Gradient3" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="127" y="188" rx="4" ry="4" fill="url(#Gradient3)" width="112" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="183" y="198" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视频：解析中 RUNNING</text>
+      <line x1="127" x2="239" y1="203" y2="203" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#9751B4C8-A51F-4082-BCDD-97D372F557FC">
+      <defs>
+         <linearGradient id="Gradient4" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="123" y="321" rx="4" ry="4" fill="url(#Gradient4)" width="122" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="183" y="331" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视频：部分成功 PARTIAL</text>
+      <line x1="123" x2="245" y1="336" y2="336" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#3EF72507-C625-4B99-8F8F-A90617D6C83A">
+      <defs>
+         <linearGradient id="Gradient5" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="133" y="393" rx="4" ry="4" fill="url(#Gradient5)" width="97" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="181" y="403" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">视频：失败 FAILED</text>
+      <line x1="133" x2="230" y1="408" y2="408" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#6EB564BB-2343-4B72-AA10-3C0988613B42">
+      <defs>
+         <linearGradient id="Gradient6" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="672" y="145" rx="4" ry="4" fill="url(#Gradient6)" width="112" height="34" stroke="#0080c0" stroke-width="1"/>
+      <text x="728" y="155" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段：待处理 PENDING</text>
+      <line x1="672" x2="784" y1="160" y2="160" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#80B166F4-3F21-472F-A166-73A3E0470799">
+      <defs>
+         <linearGradient id="Gradient7" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="673" y="209" rx="4" ry="4" fill="url(#Gradient7)" width="112" height="34" stroke="#0080c0" stroke-width="1"/>
+      <text x="729" y="219" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段：运行中 RUNNING</text>
+      <line x1="673" x2="785" y1="224" y2="224" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#FA16AEB1-A957-475A-ABA1-1B31ECBAE368">
+      <defs>
+         <linearGradient id="Gradient8" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="670" y="285" rx="4" ry="4" fill="url(#Gradient8)" width="115" height="31" stroke="#0080c0" stroke-width="1"/>
+      <text x="727" y="295" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段：完成 DONE</text>
+      <line x1="670" x2="785" y1="300" y2="300" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#B63282CE-4A47-4A18-832E-CF1F0E48F4AD">
+      <defs>
+         <linearGradient id="Gradient9" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="669" y="342" rx="4" ry="4" fill="url(#Gradient9)" width="122" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="730" y="352" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段：部分成功 PARTIAL</text>
+      <line x1="669" x2="791" y1="357" y2="357" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#D017240B-64D5-46EE-900A-C9032EE0B88F">
+      <defs>
+         <linearGradient id="Gradient10" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="679" y="417" rx="4" ry="4" fill="url(#Gradient10)" width="97" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="727" y="427" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段：失败 FAILED</text>
+      <line x1="679" x2="776" y1="432" y2="432" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#A476B233-42F4-4D1A-B8FC-BA7F26064FF0">
+      <defs>
+         <linearGradient id="Gradient11" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="680" y="490" rx="4" ry="4" fill="url(#Gradient11)" width="102" height="34" stroke="#0080c0" stroke-width="1"/>
+      <text x="731" y="500" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段：跳过 SKIPPED</text>
+      <line x1="680" x2="782" y1="505" y2="505" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#1B20529B-9DBE-4160-BBBA-983332DFD87C">
+      <defs>
+         <linearGradient id="Gradient12" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="1212" y="193" rx="4" ry="4" fill="url(#Gradient12)" width="92" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="1258" y="203" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">讲义：草稿 DRAFT</text>
+      <line x1="1212" x2="1304" y1="208" y2="208" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#43119C05-3440-42A3-BE0E-438DDD165E37">
+      <defs>
+         <linearGradient id="Gradient13" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="1186" y="259" rx="4" ry="4" fill="url(#Gradient13)" width="152" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="1262" y="269" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">讲义：待确认 PENDING_CONFIRM</text>
+      <line x1="1186" x2="1338" y1="274" y2="274" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#E2549DD8-7E5D-43EE-A475-D07281942038">
+      <defs>
+         <linearGradient id="Gradient14" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="1193" y="334" rx="4" ry="4" fill="url(#Gradient14)" width="133" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="1259" y="344" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">讲义：已确认 CONFIRMED</text>
+      <line x1="1193" x2="1326" y1="349" y2="349" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#64536CB9-3CE8-4EBB-BD0B-C65732E4C6FF">
+      <defs>
+         <linearGradient id="Gradient15" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="1205" y="396" rx="4" ry="4" fill="url(#Gradient15)" width="112" height="33" stroke="#0080c0" stroke-width="1"/>
+      <text x="1261" y="406" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">讲义：已修订 REVISED</text>
+      <line x1="1205" x2="1317" y1="411" y2="411" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#C2967702-1173-4EBB-BB74-2FF81D8FB439">
+      <defs>
+         <linearGradient id="Gradient16" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c0c0c0"/>
+            <stop offset="95%" stop-color="#0080c0"/>
+         </linearGradient>
+      </defs>
+      <ellipse cx="186" cy="79" rx="8" ry="8" fill="url(#Gradient16)" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#99BB0939-3CAC-4414-B5B5-C47811AFF446">
+      <defs>
+         <linearGradient id="Gradient17" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c0c0c0"/>
+            <stop offset="95%" stop-color="#0080c0"/>
+         </linearGradient>
+      </defs>
+      <ellipse cx="724" cy="101" rx="8" ry="8" fill="url(#Gradient17)" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#08F8EB11-D8DF-415C-97E4-0B8B5E70A32D">
+      <defs>
+         <linearGradient id="Gradient18" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c0c0c0"/>
+            <stop offset="95%" stop-color="#0080c0"/>
+         </linearGradient>
+      </defs>
+      <ellipse cx="1258" cy="153" rx="8" ry="8" fill="url(#Gradient18)" stroke="#0080c0" stroke-width="1"/>
+   </a>
 </svg>
