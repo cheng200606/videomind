@@ -1,0 +1,536 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="293mm" xmlns="http://www.w3.org/2000/svg" height="199mm" version="1.1" viewBox="0 0 1111 755" xmlns:xlink="http://www.w3.org/1999/xlink">
+   <a target="_parent" xlink:href="#9D88E015-4A93-408E-96CC-D0483FAD792C">
+      <polyline fill="none" points="163,109 281,109" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="281,109 268,112 268,106" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#52F56488-2336-458E-AED2-181AFC3DF658">
+      <polyline fill="none" points="320,124 320,144 320,144 320,164" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="320,164 317,151 323,151" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#95085EA2-8B6A-4A4E-A3EF-2A3860D9A42D">
+      <polyline fill="none" points="380,472 478,472 478,188 529,188" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="529,188 516,191 516,185" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#7232E588-C01B-41B2-AED2-16A471211D9E">
+      <polyline fill="none" points="615,287 679,287 679,286 743,286" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="743,286 730,289 730,283" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#A4B80804-3924-463A-8537-8A2BFC885CCF">
+      <polyline fill="none" points="783,299 783,333 573,333 573,363" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="573,363 570,350 576,350" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#53B99EB9-5017-42A9-8A97-FCC3A6492E68">
+      <polyline fill="none" points="615,375 746,375" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="746,375 733,378 733,372" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#DDE645A9-2868-4D4C-B577-4093B29865CD">
+      <polyline fill="none" points="786,388 786,428 573,428 573,456" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="573,456 570,443 576,443" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#3439ECE4-5B73-4E2D-8C27-D6518B055ACF">
+      <polyline fill="none" points="620,470 743,470" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="743,470 730,473 730,467" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#40A2D4EA-065C-4C6F-A7BA-86B33C9D34D3">
+      <polyline fill="none" points="785,484 785,507 574,507 574,529" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="574,529 571,516 577,516" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#C10ECD8F-8B3D-4051-9D84-D661C33758C7">
+      <polyline fill="none" points="617,543 787,543 787,603 957,603" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="957,603 944,606 944,600" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#A5F00241-8591-4166-BF05-3000F71AA48D">
+      <polyline fill="none" points="957,619 613,619" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="613,619 626,616 626,622" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#45BF4B0B-9623-4911-B831-A03B5ECA6C32">
+      <polyline fill="none" points="118,680 118,719" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="118,719 115,706 121,706" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#5530EBB4-EFB4-4BEC-BFAB-7A2A84AC3584">
+      <polyline fill="none" points="533,615 533,614 119,614 119,653" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="119,653 116,640 122,640" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <defs>
+      <radialGradient r="377" cx="123" cy="378" fx="123" fy="378" id="Gradient1" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#c8d8f8"/>
+         <stop offset="50%" stop-color="#f2f2ff"/>
+      </radialGradient>
+   </defs>
+   <rect x="15" y="16" fill="url(#Gradient1)" width="216" height="724" stroke="none" stroke-width="0"/>
+   <polyline fill="none" points="231,16 231,740" stroke="#000000" stroke-width="1"/>
+   <line x1="15" x2="231" y1="16" y2="16" stroke="#000000" stroke-width="1"/>
+   <line x1="15" x2="15" y1="16" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="15" x2="231" y1="740" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="15" x2="231" y1="42" y2="42" stroke="#000000" stroke-width="1"/>
+   <text x="123" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">前端</text>
+   <defs>
+      <radialGradient r="382" cx="355" cy="378" fx="355" fy="378" id="Gradient2" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#c8d8f8"/>
+         <stop offset="50%" stop-color="#f2f2ff"/>
+      </radialGradient>
+   </defs>
+   <rect x="231" y="16" fill="url(#Gradient2)" width="248" height="724" stroke="none" stroke-width="0"/>
+   <polyline fill="none" points="479,16 479,740" stroke="#000000" stroke-width="1"/>
+   <line x1="231" x2="479" y1="16" y2="16" stroke="#000000" stroke-width="1"/>
+   <line x1="231" x2="231" y1="16" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="231" x2="479" y1="740" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="231" x2="479" y1="42" y2="42" stroke="#000000" stroke-width="1"/>
+   <text x="355" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">接口层</text>
+   <defs>
+      <radialGradient r="376" cx="584" cy="378" fx="584" fy="378" id="Gradient3" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#c8d8f8"/>
+         <stop offset="50%" stop-color="#f2f2ff"/>
+      </radialGradient>
+   </defs>
+   <rect x="479" y="16" fill="url(#Gradient3)" width="210" height="724" stroke="none" stroke-width="0"/>
+   <polyline fill="none" points="689,16 689,740" stroke="#000000" stroke-width="1"/>
+   <line x1="479" x2="689" y1="16" y2="16" stroke="#000000" stroke-width="1"/>
+   <line x1="479" x2="479" y1="16" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="479" x2="689" y1="740" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="479" x2="689" y1="42" y2="42" stroke="#000000" stroke-width="1"/>
+   <text x="584" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">管线</text>
+   <defs>
+      <radialGradient r="376" cx="794" cy="378" fx="794" fy="378" id="Gradient4" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#c8d8f8"/>
+         <stop offset="50%" stop-color="#f2f2ff"/>
+      </radialGradient>
+   </defs>
+   <rect x="689" y="16" fill="url(#Gradient4)" width="210" height="724" stroke="none" stroke-width="0"/>
+   <polyline fill="none" points="899,16 899,740" stroke="#000000" stroke-width="1"/>
+   <line x1="689" x2="899" y1="16" y2="16" stroke="#000000" stroke-width="1"/>
+   <line x1="689" x2="689" y1="16" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="689" x2="899" y1="740" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="689" x2="899" y1="42" y2="42" stroke="#000000" stroke-width="1"/>
+   <text x="794" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">引擎</text>
+   <defs>
+      <radialGradient r="375" cx="997" cy="378" fx="997" fy="378" id="Gradient5" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#c8d8f8"/>
+         <stop offset="50%" stop-color="#f2f2ff"/>
+      </radialGradient>
+   </defs>
+   <rect x="899" y="16" fill="url(#Gradient5)" width="196" height="724" stroke="none" stroke-width="0"/>
+   <polyline fill="none" points="1095,16 1095,740" stroke="#000000" stroke-width="1"/>
+   <line x1="899" x2="1095" y1="16" y2="16" stroke="#000000" stroke-width="1"/>
+   <line x1="899" x2="899" y1="16" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="899" x2="1095" y1="740" y2="740" stroke="#000000" stroke-width="1"/>
+   <line x1="899" x2="1095" y1="42" y2="42" stroke="#000000" stroke-width="1"/>
+   <text x="997" y="32" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">存储</text>
+   <polyline fill="none" points="124,64 124,91" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="124,91 121,77 127,77" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="369,378 380,378 380,377 427,377" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="427,377 414,380 414,374" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="399" y="375" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[是]</text>
+   <polyline fill="none" points="320,404 320,406 320,406 320,458" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="320,458 317,445 323,445" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="334" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[否]</text>
+   <polyline fill="none" points="320,302 320,303 320,303 320,351" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="320,351 317,338 323,338" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="320,217 320,228 320,228 320,275" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="320,275 317,262 323,262" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="333" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[否]</text>
+   <polyline fill="none" points="376,191 397,191 397,190 418,190" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="418,190 405,193 405,187" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="392" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[是]</text>
+   <polyline fill="none" points="571,197 571,273" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="571,273 568,260 574,260" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="163,109 281,109" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="281,109 268,112 268,106" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="118,680 118,719" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="118,719 115,706 121,706" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="533,615 533,614 119,614 119,653" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="119,653 116,640 122,640" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="320,124 320,144 320,144 320,164" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="320,164 317,151 323,151" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="380,472 478,472 478,188 529,188" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="529,188 516,191 516,185" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="615,287 679,287 679,286 743,286" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="743,286 730,289 730,283" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="783,299 783,333 573,333 573,363" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="573,363 570,350 576,350" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="615,375 746,375" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="746,375 733,378 733,372" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="786,388 786,428 573,428 573,456" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="573,456 570,443 576,443" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="620,470 743,470" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="743,470 730,473 730,467" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="785,484 785,507 574,507 574,529" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="574,529 571,516 577,516" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="617,543 787,543 787,603 957,603" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="957,603 944,606 944,600" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <polyline fill="none" points="957,619 613,619" stroke="#0080ff" stroke-width="1"/>
+   <polygon fill="#0080ff" points="613,619 626,616 626,622" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   <defs>
+      <linearGradient id="Gradient6" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="83" y="91" rx="3" ry="3" fill="url(#Gradient6)" width="80" height="26" stroke="#0080c0" stroke-width="1"/>
+   <text x="123" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">选择本地视频</text>
+   <defs>
+      <linearGradient id="Gradient7" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="77" y="653" rx="3" ry="3" fill="url(#Gradient7)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="119" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">订阅进度（SSE）</text>
+   <defs>
+      <linearGradient id="Gradient8" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#c0c0c0"/>
+         <stop offset="95%" stop-color="#0080c0"/>
+      </linearGradient>
+   </defs>
+   <ellipse cx="124" cy="57" rx="7" ry="7" fill="url(#Gradient8)" stroke="#0080c0" stroke-width="1"/>
+   <defs>
+      <radialGradient r="0" cx="0" cy="0" fx="0" fy="0" id="Gradient9" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="50%" stop-color="#ffffc0"/>
+      </radialGradient>
+   </defs>
+   <polygon fill="url(#Gradient9)" points="264,191 320,164 376,191 320,217" stroke="#808000" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="319" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">存在非法文件？</text>
+   <defs>
+      <radialGradient r="48" cx="320" cy="288" fx="320" fy="288" id="Gradient10" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="50%" stop-color="#c0ffff"/>
+      </radialGradient>
+   </defs>
+   <rect x="273" y="275" rx="3" ry="3" fill="url(#Gradient10)" width="94" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="320" y="292" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">建批次 + claim</text>
+   <ellipse cx="428" cy="190" rx="10" ry="10" fill="#ffffff" stroke="#0080c0" stroke-width="1"/>
+   <line x1="421" x2="435" y1="183" y2="197" stroke="#0080c0" stroke-width="1"/>
+   <line x1="435" x2="421" y1="183" y2="197" stroke="#0080c0" stroke-width="1"/>
+   <text x="428" y="210" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">422拒收</text>
+   <ellipse cx="437" cy="377" rx="10" ry="10" fill="#ffffff" stroke="#0080c0" stroke-width="1"/>
+   <line x1="430" x2="444" y1="370" y2="384" stroke="#0080c0" stroke-width="1"/>
+   <line x1="444" x2="430" y1="370" y2="384" stroke="#0080c0" stroke-width="1"/>
+   <text x="437" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">409拒绝</text>
+   <defs>
+      <radialGradient r="55" cx="326" cy="472" fx="326" fy="472" id="Gradient11" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="50%" stop-color="#c0ffff"/>
+      </radialGradient>
+   </defs>
+   <rect x="273" y="458" rx="3" ry="3" fill="url(#Gradient11)" width="107" height="28" stroke="#0080c0" stroke-width="1"/>
+   <text x="326" y="476" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">返回 201</text>
+   <defs>
+      <radialGradient r="0" cx="0" cy="0" fx="0" fy="0" id="Gradient12" gradientUnits="userSpaceOnUse">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="50%" stop-color="#ffffc0"/>
+      </radialGradient>
+   </defs>
+   <polygon fill="url(#Gradient12)" points="271,378 320,351 369,378 320,404" stroke="#808000" stroke-width="1" stroke-linejoin="miter"/>
+   <text x="320" y="381" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">锁被占用？</text>
+   <defs>
+      <linearGradient id="Gradient13" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="530" y="170" rx="3" ry="3" fill="url(#Gradient13)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="570" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">parse_batch</text>
+   <defs>
+      <linearGradient id="Gradient14" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="530" y="273" rx="3" ry="3" fill="url(#Gradient14)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="572" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段① 转写调度</text>
+   <defs>
+      <linearGradient id="Gradient15" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="530" y="363" rx="3" ry="3" fill="url(#Gradient15)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="572" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段② 画面调度</text>
+   <defs>
+      <linearGradient id="Gradient16" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="525" y="456" rx="3" ry="3" fill="url(#Gradient16)" width="95" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="572" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段③ 结构化调度</text>
+   <defs>
+      <linearGradient id="Gradient17" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="532" y="529" rx="3" ry="3" fill="url(#Gradient17)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="574" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段④ 产物构建</text>
+   <defs>
+      <linearGradient id="Gradient18" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="533" y="601" rx="3" ry="3" fill="url(#Gradient18)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="573" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">落库并判定终态</text>
+   <defs>
+      <linearGradient id="Gradient19" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="743" y="272" rx="3" ry="3" fill="url(#Gradient19)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="783" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">ASR 转写</text>
+   <defs>
+      <linearGradient id="Gradient20" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="746" y="361" rx="3" ry="3" fill="url(#Gradient20)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="786" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">OCR 关键帧识别</text>
+   <defs>
+      <linearGradient id="Gradient21" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="743" y="456" rx="3" ry="3" fill="url(#Gradient21)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+   <text x="783" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">LLM 分块结构化</text>
+   <defs>
+      <linearGradient id="Gradient22" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+         <stop offset="5%" stop-color="#ffffff"/>
+         <stop offset="95%" stop-color="#c0ffff"/>
+      </linearGradient>
+   </defs>
+   <rect x="957" y="601" rx="3" ry="3" fill="url(#Gradient22)" width="80" height="26" stroke="#0080c0" stroke-width="1"/>
+   <text x="997" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">写 Segment</text>
+   <a target="_parent" xlink:href="#FDA88ED3-63BD-4011-AE69-176A72A003E5">
+      <polyline fill="none" points="124,64 124,91" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="124,91 121,77 127,77" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#10F0AC05-CEE6-4550-B17B-B1424964A3EE">
+      <defs>
+         <linearGradient id="Gradient23" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="83" y="91" rx="3" ry="3" fill="url(#Gradient23)" width="80" height="26" stroke="#0080c0" stroke-width="1"/>
+      <text x="123" y="107" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">选择本地视频</text>
+   </a>
+   <a target="_parent" xlink:href="#0BDA7645-9CE4-4A29-A417-7FE91AE7820D">
+      <defs>
+         <linearGradient id="Gradient24" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="77" y="653" rx="3" ry="3" fill="url(#Gradient24)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="119" y="669" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">订阅进度（SSE）</text>
+   </a>
+   <a target="_parent" xlink:href="#901EAE33-025E-478E-A6D9-14BC0A9BC6B5">
+      <defs>
+         <linearGradient id="Gradient25" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#c0c0c0"/>
+            <stop offset="95%" stop-color="#0080c0"/>
+         </linearGradient>
+      </defs>
+      <ellipse cx="124" cy="57" rx="7" ry="7" fill="url(#Gradient25)" stroke="#0080c0" stroke-width="1"/>
+   </a>
+   <a target="_parent" xlink:href="#AAF06750-EF7A-439B-BB05-B18070ABCA8F">
+      <polyline fill="none" points="369,378 380,378 380,377 427,377" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="427,377 414,380 414,374" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="399" y="375" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[是]</text>
+   </a>
+   <a target="_parent" xlink:href="#B6AD9A05-EDC3-4DAB-B502-A5401246766C">
+      <polyline fill="none" points="320,404 320,406 320,406 320,458" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="320,458 317,445 323,445" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="334" y="429" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[否]</text>
+   </a>
+   <a target="_parent" xlink:href="#46B2467E-D797-4B44-9CDE-0D807ECABB20">
+      <polyline fill="none" points="320,302 320,303 320,303 320,351" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="320,351 317,338 323,338" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#98264097-D5EA-4CAC-8F49-B17A9FD0341D">
+      <polyline fill="none" points="320,217 320,228 320,228 320,275" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="320,275 317,262 323,262" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="333" y="241" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[否]</text>
+   </a>
+   <a target="_parent" xlink:href="#D26C47D5-3B51-4B38-AF19-D5EAD6921B4C">
+      <polyline fill="none" points="376,191 397,191 397,190 418,190" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="418,190 405,193 405,187" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="392" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">[是]</text>
+   </a>
+   <a target="_parent" xlink:href="#89E08775-4EC4-4D22-9D7B-EA96A80C2626">
+      <defs>
+         <radialGradient r="0" cx="0" cy="0" fx="0" fy="0" id="Gradient26" gradientUnits="userSpaceOnUse">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="50%" stop-color="#ffffc0"/>
+         </radialGradient>
+      </defs>
+      <polygon fill="url(#Gradient26)" points="264,191 320,164 376,191 320,217" stroke="#808000" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="319" y="193" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">存在非法文件？</text>
+   </a>
+   <a target="_parent" xlink:href="#D9224F08-DA5D-4AA6-8D2C-BAC64A9AF592">
+      <defs>
+         <radialGradient r="48" cx="320" cy="288" fx="320" fy="288" id="Gradient27" gradientUnits="userSpaceOnUse">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="50%" stop-color="#c0ffff"/>
+         </radialGradient>
+      </defs>
+      <rect x="273" y="275" rx="3" ry="3" fill="url(#Gradient27)" width="94" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="320" y="292" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">建批次 + claim</text>
+   </a>
+   <a target="_parent" xlink:href="#C26F4D54-A285-4192-A532-526223C83E95">
+      <ellipse cx="428" cy="190" rx="10" ry="10" fill="#ffffff" stroke="#0080c0" stroke-width="1"/>
+      <line x1="421" x2="435" y1="183" y2="197" stroke="#0080c0" stroke-width="1"/>
+      <line x1="435" x2="421" y1="183" y2="197" stroke="#0080c0" stroke-width="1"/>
+      <text x="428" y="210" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">422拒收</text>
+   </a>
+   <a target="_parent" xlink:href="#8498ADAD-390D-4064-92C6-D5D83EFC1655">
+      <ellipse cx="437" cy="377" rx="10" ry="10" fill="#ffffff" stroke="#0080c0" stroke-width="1"/>
+      <line x1="430" x2="444" y1="370" y2="384" stroke="#0080c0" stroke-width="1"/>
+      <line x1="444" x2="430" y1="370" y2="384" stroke="#0080c0" stroke-width="1"/>
+      <text x="437" y="397" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">409拒绝</text>
+   </a>
+   <a target="_parent" xlink:href="#C7749B4E-A9B6-4278-8DF0-C64CB5C85535">
+      <defs>
+         <radialGradient r="55" cx="326" cy="472" fx="326" fy="472" id="Gradient28" gradientUnits="userSpaceOnUse">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="50%" stop-color="#c0ffff"/>
+         </radialGradient>
+      </defs>
+      <rect x="273" y="458" rx="3" ry="3" fill="url(#Gradient28)" width="107" height="28" stroke="#0080c0" stroke-width="1"/>
+      <text x="326" y="476" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">返回 201</text>
+   </a>
+   <a target="_parent" xlink:href="#D288AA14-649E-4240-B4A3-B7BB9CD4E0F1">
+      <defs>
+         <radialGradient r="0" cx="0" cy="0" fx="0" fy="0" id="Gradient29" gradientUnits="userSpaceOnUse">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="50%" stop-color="#ffffc0"/>
+         </radialGradient>
+      </defs>
+      <polygon fill="url(#Gradient29)" points="271,378 320,351 369,378 320,404" stroke="#808000" stroke-width="1" stroke-linejoin="miter"/>
+      <text x="320" y="381" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">锁被占用？</text>
+   </a>
+   <a target="_parent" xlink:href="#BEBB5C79-05EB-4C8C-B682-B08F43C5A7E2">
+      <polyline fill="none" points="571,197 571,273" stroke="#0080ff" stroke-width="1"/>
+      <polygon fill="#0080ff" points="571,273 568,260 574,260" stroke="#0080ff" stroke-width="1" stroke-linejoin="miter"/>
+   </a>
+   <a target="_parent" xlink:href="#8D35514A-B8C7-405C-A98F-3CE08524E0B8">
+      <defs>
+         <linearGradient id="Gradient30" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="530" y="170" rx="3" ry="3" fill="url(#Gradient30)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="570" y="186" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">parse_batch</text>
+   </a>
+   <a target="_parent" xlink:href="#B23BEC4B-6B79-4FA1-A265-D846C339A65C">
+      <defs>
+         <linearGradient id="Gradient31" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="530" y="273" rx="3" ry="3" fill="url(#Gradient31)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="572" y="289" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段① 转写调度</text>
+   </a>
+   <a target="_parent" xlink:href="#7A2F1136-C566-478F-A611-E7E0468D3BA1">
+      <defs>
+         <linearGradient id="Gradient32" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="530" y="363" rx="3" ry="3" fill="url(#Gradient32)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="572" y="379" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段② 画面调度</text>
+   </a>
+   <a target="_parent" xlink:href="#B64FD9D4-6D00-4C84-9217-3A5A54D256A0">
+      <defs>
+         <linearGradient id="Gradient33" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="525" y="456" rx="3" ry="3" fill="url(#Gradient33)" width="95" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="572" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段③ 结构化调度</text>
+   </a>
+   <a target="_parent" xlink:href="#4CB9E461-6BB7-4AB0-8923-3B4EBD29B767">
+      <defs>
+         <linearGradient id="Gradient34" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="532" y="529" rx="3" ry="3" fill="url(#Gradient34)" width="85" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="574" y="545" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">阶段④ 产物构建</text>
+   </a>
+   <a target="_parent" xlink:href="#1E0B5993-99D9-49DC-A086-F3A646464A95">
+      <defs>
+         <linearGradient id="Gradient35" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="533" y="601" rx="3" ry="3" fill="url(#Gradient35)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="573" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">落库并判定终态</text>
+   </a>
+   <a target="_parent" xlink:href="#38FA2550-37BB-4EB5-9BDF-1FD40C0C5A77">
+      <defs>
+         <linearGradient id="Gradient36" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="743" y="272" rx="3" ry="3" fill="url(#Gradient36)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="783" y="288" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">ASR 转写</text>
+   </a>
+   <a target="_parent" xlink:href="#605447A8-98EC-405D-8614-B11F814F9362">
+      <defs>
+         <linearGradient id="Gradient37" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="746" y="361" rx="3" ry="3" fill="url(#Gradient37)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="786" y="377" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">OCR 关键帧识别</text>
+   </a>
+   <a target="_parent" xlink:href="#F9793CAA-6AF4-436D-9E07-C690689280E1">
+      <defs>
+         <linearGradient id="Gradient38" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="743" y="456" rx="3" ry="3" fill="url(#Gradient38)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="783" y="472" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">LLM 分块结构化</text>
+   </a>
+   <a target="_parent" xlink:href="#B80CC762-BB91-4B6B-A461-E6A6159E049D">
+      <defs>
+         <linearGradient id="Gradient39" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="957" y="601" rx="3" ry="3" fill="url(#Gradient39)" width="80" height="26" stroke="#0080c0" stroke-width="1"/>
+      <text x="997" y="617" fill="#000000" font-size="10" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">写 Segment</text>
+   </a>
+   <a target="_parent" xlink:href="#9ADCFA77-00AB-49B4-B8F7-EB07B9A9FBF7">
+      <defs>
+         <linearGradient id="Gradient40" x1="0%" x2="100%" y1="0%" y2="100%" gradientUnits="objectBoundingBox">
+            <stop offset="5%" stop-color="#ffffff"/>
+            <stop offset="95%" stop-color="#c0ffff"/>
+         </linearGradient>
+      </defs>
+      <rect x="281" y="97" rx="3" ry="3" fill="url(#Gradient40)" width="80" height="27" stroke="#0080c0" stroke-width="1"/>
+      <text x="321" y="114" fill="#000000" font-size="12" font-family="'Arial Unicode MS','新宋体'" text-anchor="middle">上传预检</text>
+   </a>
+   <a target="_parent" xlink:href="#F2FEF23B-50A6-4131-B38B-A0841F23339B">
+      <ellipse cx="118" cy="725" rx="7" ry="6" fill="#ffffff" stroke="#0080c0" stroke-width="1"/>
+      <line x1="113" x2="123" y1="721" y2="730" stroke="#0080c0" stroke-width="1"/>
+      <line x1="123" x2="113" y1="721" y2="730" stroke="#0080c0" stroke-width="1"/>
+   </a>
+</svg>
