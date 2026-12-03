@@ -509,3 +509,12 @@
 - **zrt（B）**：新增 `docs/figures/修改/` 最终图源与导出集（`949c5a9`，50 个文件）——六个子目录：`图1-用例图`（`fig1-usecase.oom/.png/.svg`）、`图2-数据流图`（`图2-0-上下文图` 与 `图2-1-1层分解` 的整图 + PD 导出，图源 `图2-数据流图.bpm`）、`图3-时序图A`（PD 导出 + 中文版 / 美观版 / 总览-ref 示意图，图源 `.oom/.oob`）、`图4-时序图B`（PD 导出 + 中文版，图源 `.oom`）、`图7-状态图`（PD 导出 + 带方框 / 无方框 / 三列参考图，图源 `.oom`）、`泳道图`（图 2B 解析流程泳道图 PD 导出与参考图，图源 `.oom/.oob`）及 `泳道图留档`；每个子目录附 `README.md` 说明图源工具与导出方式
 - **程夏（组长）**：重导出 `docs/figures/修改/` 下 6 张 PD 导出 SVG（`30ed39f`）——图 2-0 上下文图、图 2-1-1 层分解、图 3 时序图 A、图 4 时序图 B、图 7 状态图、图 2B 解析流程泳道图；`git diff -w` 零差异，仅空白与换行格式重写，图元与文字未变
 - **程夏（组长）**：评审并合入该分支（`fb94734`，`--no-ff`）——`develop` 先快进至 `origin/develop`（`8a49d91`）后合并，无冲突；推送被分支保护提示「需走 PR」，按组长直推留痕规则以管理员权限推送，本条即留痕
+
+### 交付文档配图改 PD 导出 · 清理非 PD 图源（2026-12-03 组长直推，按权限矩阵留痕）
+
+- **程夏（组长）**：`docs/delivery/VideoMind_交付文档_v0.17.docx` 的六张结构图换为 PowerDesigner 导出件——图 2-1 系统端到端主流程（0 层 DFD）、图 3-1 用例图、图 4-2 数据流图 1 层分解、图 4-4 时序图 A、图 4-5 时序图 B、图 4-6 状态图；PNG 回退图与 Word 原生 SVG 部件同步替换，显示尺寸按新图长宽比重算（宽 15 cm，超 18 cm 高按高缩），不拉伸变形
+- **程夏（组长）**：`docs/figures/svg/` 六个正式图同步为 PD 导出 SVG（`fig1-usecase` / `fig2-dataflow-context` / `fig2-dataflow-level1` / `fig3-sequence-task-submit` / `fig4-sequence-note` / `fig7-state-machine`）——图注「来源」路径不变且仍成立，重跑 `tools/fill_delivery_docx.py` 不会退回旧图
+- **程夏（组长）**：新增 `tools/swap_pd_figures.py`——按图注里的 svg 文件名定位内嵌图并替换为 PD 导出件，替换前备份到 `.dsh/backup/`，按长宽比重算显示尺寸
+- **程夏（组长）**：删除非 PD 导出的图源——`docs/figures/src/` 下 6 个 `.drawio`，以及 `docs/figures/修改/` 下的中文版 / 美观版 / 总览-ref / 仓库版位图与三列、带方框、无方框参考图；`tools/check_figure_refs.py`、`tools/check_doc_refs.py` 复核 0 处悬空
+- **程夏（组长）**：图 1-1 技术路线图、图 4-1 部署图、图 4-3 类图、图 4-7 ER 图、图 5-1 多模态示意图暂无 PD 导出件，沿用现有 SVG；图 3-2 活动图仍为待补（PD 泳道图不含「知识点 → 卡点判定」分支，口径不符，未并入）
+
