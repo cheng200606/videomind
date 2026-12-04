@@ -35,6 +35,7 @@
 
 - 原型：`docs/prototype/`（高保真 22 页导出物、设计说明、AI 使用声明、墨刀交付链接与复现性说明）
 - 图：`docs/figures/src/`（图源文件）→ `docs/figures/svg/`（矢量导出物）
+- PowerDesigner 源：`docs/figures/src/powerdesigner/`（图 5/6/8 的 `.oom`/`.pdm` 与版本口径）
 - 图号、张数与每张图的验收口径，见 [交付与排期.md §4.2](交付与排期.md)
 
 ## 3. 口径优先级（冲突时按序）
