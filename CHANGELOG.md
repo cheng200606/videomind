@@ -518,3 +518,14 @@
 - **程夏（组长）**：删除非 PD 导出的图源——`docs/figures/src/` 下 6 个 `.drawio`，以及 `docs/figures/修改/` 下的中文版 / 美观版 / 总览-ref / 仓库版位图与三列、带方框、无方框参考图；`tools/check_figure_refs.py`、`tools/check_doc_refs.py` 复核 0 处悬空
 - **程夏（组长）**：图 1-1 技术路线图、图 4-1 部署图、图 4-3 类图、图 4-7 ER 图、图 5-1 多模态示意图暂无 PD 导出件，沿用现有 SVG；图 3-2 活动图仍为待补（PD 泳道图不含「知识点 → 卡点判定」分支，口径不符，未并入）
 
+
+---
+
+## [C 线 PowerDesigner 出图] — 2026-12-04（未发布 Release）
+
+### 图 5 / 图 6 / 图 8 重做（C）
+
+- **C（Al）**：用 PowerDesigner 16.5 重做图 5 类图、图 6 ER 图、图 8 部署图，替换 `docs/figures/svg/fig5-class.svg`、`fig6-er.svg`、`fig8-deployment.svg`；新增 `docs/figures/src/powerdesigner/fig5-class.oom`（图 5 + 图 8 两个 diagram）与 `fig6-er.pdm`（11 表 / 10 外键 / 索引）。
+- **C（Al）**：图 5 保留 11 个实体、3 类策略、`AsrEngine` 第四接缝；图 6 保持 11 表口径；图 8 保持 Electron + sidecar + SQLite，不画 Docker / MySQL / Redis；三张图均无图内标题。
+- **C（Al）**：如实记录三类偏差——PowerDesigner 16.5（非 16.7）；PDM 的 DBMS 为 MySQL 5.0（16.5 无 SQLite 定义，PDM 不用于生成 SQLite DDL）；图 5 的聚合菱形用连线 `ArrowStyle` 绘制，`.oom` 的 `Association.Aggregation` 属性仍为 False。图 8 的 6 条连接已画出，其中 `spawn + /api/health` 一条走线被符号遮挡。2x PNG 未入库（交付包内为位图放大，不是矢量重渲染）。
+- **C（Al）**：旧图 5/6/8 的 `.puml` / `fig5-class.py` 保留为历史源；新的官方源以 `docs/figures/src/powerdesigner/` 为准，`fig5-class.py` 不再用于生成当前 SVG。
